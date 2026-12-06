@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechXavier — Product Design, Custom Software &amp; AI Automation</title>
+  <meta name="description" content="Product design, custom SaaS development, and AI workflow automation for ambitious founders. Ship a product that sells itself." />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Minimal Navbar (The Small Square Cadence + GSAP Mega-Menus) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="TechXavier Home">
+        <img class="brand-logo-img" src="./assets/v2/logo.svg" alt="TechXavier" width="136" height="40" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work" class="nav-item">Work</a>
+        <a href="#pricing" class="nav-item">Pricing</a>
+
+        <!-- GSAP Hover Mega-Menu: Services -->
+        <div class="nav-dropdown" data-dropdown="services">
+          <button type="button" class="nav-item nav-drop-btn" aria-expanded="false">
+            <span>Services</span>
+            <svg class="chev" viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true">
+              <path d="M4 6.2L8 10.2L12 6.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="mega-menu" role="menu">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <div class="mega-cat">DESIGN</div>
+                <a href="#work" class="mega-item" role="menuitem">
+                  <span class="mega-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M9 4v16" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </span>
+                  <span class="mega-copy">
+                    <strong>Product &amp; UI/UX Design</strong>
+                    <span>SaaS dashboards, Figma systems, and conversion UX</span>
+                  </span>
+                </a>
+                <a href="#work" class="mega-item" role="menuitem">
+                  <span class="mega-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </span>
+                  <span class="mega-copy">
+                    <strong>Web Design &amp; Rebuilds</strong>
+                    <span>Sub-second marketing sites built with zero templates</span>
+                  </span>
+                </a>
+              </div>
+
+              <div class="mega-col">
+                <div class="mega-cat">ENGINEERING</div>
+                <a href="#work" class="mega-item" role="menuitem">
+                  <span class="mega-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </span>
+                  <span class="mega-copy">
+                    <strong>Custom SaaS &amp; Web Apps</strong>
+                    <span>Next.js, React, Node.js, PostgreSQL &amp; mobile apps</span>
+                  </span>
+                </a>
+                <a href="#pricing" class="mega-item" role="menuitem">
+                  <span class="mega-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><path d="M4 17l5-5 4 3 7-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span class="mega-copy">
+                    <strong>Core Web Vitals &amp; SEO</strong>
+                    <span>0.4s load speed, technical schema &amp; local ranking</span>
+                  </span>
+                </a>
+              </div>
+
+              <div class="mega-col">
+                <div class="mega-cat">AI &amp; AUTOMATION</div>
+                <a href="#studio" class="mega-item" role="menuitem">
+                  <span class="mega-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><path d="M12 3v18M7 8v8M17 6v12M3 11v2M21 10v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </span>
+                  <span class="mega-copy">
+                    <strong>AI Voice Receptionist</strong>
+                    <span>&lt;2s call pickup, instant SMS &amp; CRM booking</span>
+                  </span>
+                </a>
+                <a href="#studio" class="mega-item" role="menuitem">
+                  <span class="mega-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><circle cx="6" cy="12" r="2.5" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="7" r="2.5" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="17" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 11l7-3M8.5 13l7 3" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </span>
+                  <span class="mega-copy">
+                    <strong>Workflow &amp; CRM Sync</strong>
+                    <span>Autonomous underwriting, quoting &amp; dispatch</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- GSAP Dropdown: Free Tools -->
+        <div class="nav-dropdown" data-dropdown="tools">
+          <button type="button" class="nav-item nav-drop-btn" aria-expanded="false">
+            <span>Tools</span>
+            <svg class="chev" viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true">
+              <path d="M4 6.2L8 10.2L12 6.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="mega-menu mega-menu-sm" role="menu">
+            <div class="mega-cat">FREE BROWSER TOOLS</div>
+            <button type="button" class="mega-item" role="menuitem" data-open-tool="ai-roi">
+              <span class="mega-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><path d="M12 3v18M7 8v8M17 6v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <span class="mega-copy">
+                <strong>AI Receptionist ROI</strong>
+                <span>Calculate monthly revenue recovered from missed calls</span>
+              </span>
+            </button>
+            <button type="button" class="mega-item" role="menuitem" data-open-tool="speed-roi">
+              <span class="mega-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none"><path d="M4 17a8 8 0 1 1 16 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 17l4-6" stroke="#EC7423" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span class="mega-copy">
+                <strong>0.4s Speed Lift Estimator</strong>
+                <span>See conversion lift moving off bloated templates</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <a href="#faq" class="nav-item">FAQ</a>
+      </nav>
+
+      <div class="nav-right">
+        <button type="button" class="cta-pill cta-pill-sm" data-open-scheduler="Free Strategy Call">
+          <span>Book Your Free Call</span>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </button>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Clean Mobile Menu Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="#work" class="m-link">Work</a>
+      <a href="#studio" class="m-link">Studio Explorations</a>
+      <a href="#pricing" class="m-link">Pricing</a>
+      <a href="#faq" class="m-link">FAQ</a>
+      <button type="button" class="m-link m-btn" data-open-tool="ai-roi">AI ROI Calculator</button>
+      <button type="button" class="m-link m-btn" data-open-tool="speed-roi">Speed Lift Estimator</button>
+      <div class="m-bottom">
+        <button type="button" class="cta-pill cta-full" data-open-scheduler="Free Strategy Call">
+          <span>Book Your Free Strategy Call</span>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </button>
+        <a href="mailto:contact@techxavier.com" class="m-email">contact@techxavier.com</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- BAND 1: Ultra-Airy Asymmetric Hero + Interactive Flagship Showreel + Vertical Logo Swapper -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <h1 class="hero-h1 gs-hero">
+              Product design, custom software &amp; AI automation for ambitious founders. <span class="h1-muted">Ship a product that sells itself.</span>
+            </h1>
+          </div>
+
+          <div class="hero-right gs-hero">
+            <ul class="proof-bar" aria-label="Studio track record">
+              <li>
+                <span class="cyan-sq" aria-hidden="true"></span>
+                <span class="proof-line"><strong class="tabular">50+</strong> Custom systems shipped</span>
+              </li>
+              <li>
+                <span class="cyan-sq" aria-hidden="true"></span>
+                <span class="proof-line"><strong class="tabular">+185%</strong> Avg. inbound conversion lift</span>
+              </li>
+              <li>
+                <span class="cyan-sq" aria-hidden="true"></span>
+                <span class="proof-line"><strong>Now Booking</strong> Limited spots each month</span>
+              </li>
+            </ul>
+
+            <div class="hero-actions">
+              <button type="button" class="cta-pill" data-open-scheduler="Free Strategy Call">
+                <span>Book Your Free Strategy Call</span>
+                <span class="arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <a href="#work" class="hero-ghost-link">Explore work &darr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visually Arresting Above-the-Fold Interactive Hero Showreel Stage -->
+        <div class="hero-reel-wrap gs-hero" id="hero-reel-wrap">
+          <div class="hero-reel-stage" id="hero-reel">
+            <div class="reel-sheen" aria-hidden="true"></div>
+
+            <div class="reel-top-hud">
+              <span class="reel-live-chip"><span class="reel-dot" aria-hidden="true"></span><span>PRODUCTION REEL · 2026</span></span>
+              <span class="reel-metric-chip tabular" id="reel-metric">0.4s Median LCP · 100% Client IP</span>
+            </div>
+
+            <div class="reel-slides">
+              <img class="reel-img is-active" data-slide="0" src="./assets/portfolio/p00-techxavier-hero.webp" alt="TechXavier flagship gallery-white editorial website hero and product analytics dashboard in signature orange and obsidian accents" width="1586" height="992" />
+              <img class="reel-img" data-slide="1" src="./assets/portfolio/p14-cortex.webp" alt="Cortex AI enterprise infrastructure and autonomous workflow interface" width="1586" height="992" />
+              <img class="reel-img" data-slide="2" src="./assets/portfolio/p16-lumina.webp" alt="Lumina AI telemetry and cloud observability dashboard over twilight horizon" width="1586" height="992" />
+            </div>
+
+            <div class="reel-dock" role="tablist" aria-label="Featured studio showcase reel">
+              <button type="button" class="reel-pill is-active" role="tab" aria-selected="true" data-reel-idx="0">
+                <span class="reel-pill-text"><span class="tabular reel-num">01</span> Product Suite</span>
+                <span class="reel-prog" aria-hidden="true"><i></i></span>
+              </button>
+              <button type="button" class="reel-pill" role="tab" aria-selected="false" data-reel-idx="1">
+                <span class="reel-pill-text"><span class="tabular reel-num">02</span> AI Enterprise OS</span>
+                <span class="reel-prog" aria-hidden="true"><i></i></span>
+              </button>
+              <button type="button" class="reel-pill" role="tab" aria-selected="false" data-reel-idx="2">
+                <span class="reel-pill-text"><span class="tabular reel-num">03</span> Cloud Telemetry</span>
+                <span class="reel-prog" aria-hidden="true"><i></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vertical Slot Swapper (Zero Cliché Marquee) -->
+        <div class="logo-strip gs-hero">
+          <p class="logo-strip-caption">10+ years of engineering behind products &amp; stacks at</p>
+          <div class="tss-logos" id="tss-logos" aria-live="off">
+            <div class="tss-logo-slot"><span class="tss-logo-word"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.98 10.6c0-.83-.72-1.15-1.88-1.15-1.66 0-3.75.5-5.41 1.4V6.88c1.81-.72 3.6-1.01 5.41-1.01 4.43 0 7.42 2.18 7.42 5.91 0 5.48-7.55 4.5-7.55 6.89 0 .97.85 1.29 2.04 1.29 1.76 0 4.02-.72 5.8-1.71v4.01c-1.97.85-3.96 1.21-5.8 1.21-4.53 0-7.65-2.12-7.65-5.95 0-5.87 7.62-4.81 7.62-6.92Z"/></svg><span>Stripe</span></span></div>
+            <div class="tss-logo-slot"><span class="tss-logo-word"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 16.5V7.8l9.2 11.4M15.5 7.5v5.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Next.js</span></span></div>
+            <div class="tss-logo-slot"><span class="tss-logo-word"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 3.5 21.5 20h-19L12 3.5Z"/></svg><span>Vercel</span></span></div>
+            <div class="tss-logo-slot"><span class="tss-logo-word"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M12 2.8a4.4 4.4 0 0 1 4 2.5 4.4 4.4 0 0 1 4.8 4.4 4.4 4.4 0 0 1-1.7 3.5 4.4 4.4 0 0 1-1.9 5.3 4.4 4.4 0 0 1-4.4-.2 4.4 4.4 0 0 1-4.8-4.4 4.4 4.4 0 0 1 1.7-3.5 4.4 4.4 0 0 1 2.3-7.6Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="2.7" stroke="currentColor" stroke-width="1.6"/></svg><span>OpenAI</span></span></div>
+            <div class="tss-logo-slot"><span class="tss-logo-word"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><rect x="6.5" y="3" width="5.5" height="5.5" rx="2.75" stroke="currentColor" stroke-width="1.8"/><rect x="12" y="3" width="5.5" height="5.5" rx="2.75" stroke="currentColor" stroke-width="1.8"/><rect x="6.5" y="8.75" width="5.5" height="5.5" rx="2.75" stroke="currentColor" stroke-width="1.8"/><circle cx="14.75" cy="11.5" r="2.75" stroke="currentColor" stroke-width="1.8"/><path d="M6.5 17.25a2.75 2.75 0 0 1 2.75-2.75H12v2.75a2.75 2.75 0 1 1-5.5 0Z" stroke="currentColor" stroke-width="1.8"/></svg><span>Figma</span></span></div>
+            <div class="tss-logo-slot"><span class="tss-logo-word"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M4.2 14.5 9.5 19.8M5.8 10.6l7.6 7.6M8.8 7.5l7.7 7.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Linear</span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 2: Pinned Horizontal Scroll 10-Project Showcase + End-of-Track "Show All (32+)" Card -->
+    <section class="hwork-band" id="work">
+      <div class="container">
+        <div class="hwork-head">
+          <div>
+            <h2 class="tsp-h2">Selected work</h2>
+            <p class="tsp-sub">Ten flagship web and product builds engineered from zero-template systems. Scroll horizontally to explore 32+ shipped launches.</p>
+          </div>
+          <div class="hwork-controls">
+            <span class="hwork-counter tabular" id="hwork-counter">01 / 10</span>
+            <button type="button" class="round-arrow" id="hw-prev" aria-label="Previous project">&larr;</button>
+            <button type="button" class="round-arrow" id="hw-next" aria-label="Next project">&rarr;</button>
+            <button type="button" class="cta-pill cta-pill-white cta-pill-sm" data-open-archive>
+              <span>Show All 32 Projects</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hwork-viewport" id="hwork-viewport">
+        <div class="hwork-track" id="hwork-track">
+          <!-- 01 Kestrel -->
+          <article class="hw-card" data-project-idx="0">
+            <button type="button" class="hw-card-hit" data-open-project="kestrel" aria-label="Inspect Kestrel case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p01-kestrel.webp" alt="Kestrel dark obsidian B2B revenue operations SaaS website hero" width="1586" height="992" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">01</span>
+                  <h3>Kestrel</h3>
+                  <span class="hw-cat">Revenue SaaS</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">94% Win Velocity</strong> · $1.42M live pipeline UI</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 02 Velora -->
+          <article class="hw-card" data-project-idx="1">
+            <button type="button" class="hw-card-hit" data-open-project="velora" aria-label="Inspect Velora case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p02-velora.webp" alt="Velora twilight alpine landscape depth-masked behind autonomous workflow automation UI" width="1586" height="992" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">02</span>
+                  <h3>Velora</h3>
+                  <span class="hw-cat">AI Automation</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">4.8 ★ Rating</strong> · Autonomous webhook &amp; billing flows</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 03 AetherFlow -->
+          <article class="hw-card" data-project-idx="2">
+            <button type="button" class="hw-card-hit" data-open-project="aetherflow" aria-label="Inspect AetherFlow case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p03-aetherflow.webp" alt="AetherFlow sunlit sky backdrop with real-time multi-team orchestration canvas" width="1586" height="992" loading="lazy" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">03</span>
+                  <h3>AetherFlow</h3>
+                  <span class="hw-cat">Workflow OS</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">&lt;1.5s Dispatch</strong> · Cross-team routing &amp; intake</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 04 Aurelia -->
+          <article class="hw-card" data-project-idx="3">
+            <button type="button" class="hw-card-hit" data-open-project="aurelia" aria-label="Inspect Aurelia case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p04-aurelia.webp" alt="Aurelia classical marble sculpture editorial hero with brushed titanium corporate card" width="1586" height="992" loading="lazy" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">04</span>
+                  <h3>Aurelia</h3>
+                  <span class="hw-cat">Global FinTech</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">+$24M TVL</strong> · Multi-currency founder treasury</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 05 PulseGrid -->
+          <article class="hw-card" data-project-idx="4">
+            <button type="button" class="hw-card-hit" data-open-project="pulsegrid" aria-label="Inspect PulseGrid case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p05-pulsegrid.webp" alt="PulseGrid warm cream SaaS analytics hero with live revenue stream dashboard" width="1586" height="992" loading="lazy" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">05</span>
+                  <h3>PulseGrid</h3>
+                  <span class="hw-cat">Product Analytics</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">+18.4% NRR</strong> · 153K+ monthly active users tracked</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 06 Cadence -->
+          <article class="hw-card" data-project-idx="5">
+            <button type="button" class="hw-card-hit" data-open-project="cadence" aria-label="Inspect Cadence case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p06-cadence.webp" alt="Cadence rolling emerald hills depth-masked over AI call intelligence dashboard" width="1586" height="992" loading="lazy" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">06</span>
+                  <h3>Cadence</h3>
+                  <span class="hw-cat">Voice AI SaaS</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">92% Follow-Up</strong> · Automated call summaries &amp; tasks</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 07 Strata -->
+          <article class="hw-card" data-project-idx="6">
+            <button type="button" class="hw-card-hit" data-open-project="strata" aria-label="Inspect Strata case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p07-strata.webp" alt="Strata atmospheric mountain ridge horizon hero dissolving smoothly to obsidian" width="1586" height="992" loading="lazy" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">07</span>
+                  <h3>Strata</h3>
+                  <span class="hw-cat">Executive AI</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">0.4s Triage</strong> · Zero-latency executive inbox engine</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 08 Vanta Ledger -->
+          <article class="hw-card" data-project-idx="7">
+            <button type="button" class="hw-card-hit" data-open-project="vanta" aria-label="Inspect Vanta Ledger case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p08-vanta.webp" alt="Vanta Ledger editorial bone-linen grid hero with tactile hardware security key and spend cards" width="1586" height="992" loading="lazy" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">08</span>
+                  <h3>Vanta Ledger</h3>
+                  <span class="hw-cat">Spend Control</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">$24.8K/mo Saved</strong> · Automated expense approvals</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 09 Veritas -->
+          <article class="hw-card" data-project-idx="8">
+            <button type="button" class="hw-card-hit" data-open-project="veritas" aria-label="Inspect Veritas case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p09-veritas.webp" alt="Veritas electric cobalt sky and sunlit grass overlapping compliance workflow platform" width="1586" height="992" loading="lazy" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">09</span>
+                  <h3>Veritas</h3>
+                  <span class="hw-cat">Compliance Tech</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">100% SOC2 Ready</strong> · Automated audit &amp; policy checks</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- 10 Kova Pay -->
+          <article class="hw-card" data-project-idx="9">
+            <button type="button" class="hw-card-hit" data-open-project="kova" aria-label="Inspect Kova Pay case study">
+              <div class="hw-frame">
+                <img src="./assets/portfolio/p10-kova.webp" alt="Kova Pay clean gallery-white global payments platform with live transfer widgets" width="1586" height="992" loading="lazy" />
+              </div>
+              <div class="hw-meta">
+                <div class="hw-meta-top">
+                  <span class="hw-idx tabular">10</span>
+                  <h3>Kova Pay</h3>
+                  <span class="hw-cat">Cross-Border Pay</span>
+                </div>
+                <p class="hw-outcome"><strong class="tabular">42 Currencies</strong> · Instant international settlement UI</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- End-of-Track Card #11: Show All Projects (32+) -->
+          <article class="hw-card hw-end-card" data-project-idx="10">
+            <div class="hw-end-inner">
+              <span class="hw-end-kicker">FULL STUDIO ARCHIVE · 2020–2026</span>
+              <div class="hw-end-count tabular">32+</div>
+              <h3>Every SaaS app, AI workflow &amp; web launch shipped.</h3>
+              <p>Filter all 32+ production builds across SaaS, AI Voice, FinTech, Healthcare, and Headless E-Commerce.</p>
+              <button type="button" class="cta-pill cta-pill-light" data-open-archive>
+                <span>Show All Projects</span>
+                <span class="arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <div class="hw-end-glow" aria-hidden="true"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="container hwork-foot-row">
+        <div class="hwork-progress-track" aria-hidden="true">
+          <div class="hwork-progress-fill" id="hwork-progress-fill"></div>
+        </div>
+        <button type="button" class="hwork-mobile-all cta-pill cta-pill-white cta-full" data-open-archive>
+          <span>Show All 32 Projects</span>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- BAND 3: "More from the studio" 2-Column Full-Bleed UI Explorations Wall -->
+    <section class="studio-band" id="studio">
+      <div class="container">
+        <div class="band-head gs-reveal">
+          <h2 class="tsp-h2">More from the studio</h2>
+          <p class="tsp-sub">Selected SaaS dashboards, mobile interfaces, AI workflows, and design systems shipped from scratch. Hover or click any frame.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <button type="button" class="studio-shot gs-reveal" data-open-project="meridian" aria-label="Inspect Meridian CRM">
+            <img src="./assets/portfolio/p11-meridian.webp" alt="Meridian CRM editorial SaaS hero featuring sunlit cloud artwork and revenue team positioning" width="1586" height="992" loading="lazy" />
+            <span class="shot-badge" aria-hidden="true"><span class="shot-dot"></span><span>Inspect UI</span></span>
+            <span class="shot-caption">
+              <strong>Meridian CRM</strong>
+              <span>SaaS Web App</span>
+            </span>
+          </button>
+
+          <button type="button" class="studio-shot gs-reveal" data-open-project="solvex" aria-label="Inspect Solvex Capital">
+            <img src="./assets/portfolio/p12-solvex.webp" alt="Solvex Capital warm editorial treasury platform with metallic corporate card and live cash-flow telemetry" width="1586" height="992" loading="lazy" />
+            <span class="shot-badge" aria-hidden="true"><span class="shot-dot"></span><span>Inspect UI</span></span>
+            <span class="shot-caption">
+              <strong>Solvex Capital</strong>
+              <span>FinTech Platform</span>
+            </span>
+          </button>
+
+          <button type="button" class="studio-shot gs-reveal" data-open-project="nordic" aria-label="Inspect Nordic Banking">
+            <img src="./assets/portfolio/p13-nordic.webp" alt="Nordic gallery-white consumer fintech mobile app and orbital asset allocation showcase" width="1586" height="992" loading="lazy" />
+            <span class="shot-badge" aria-hidden="true"><span class="shot-dot"></span><span>Inspect UI</span></span>
+            <span class="shot-caption">
+              <strong>Nordic Banking</strong>
+              <span>FinTech &amp; Mobile</span>
+            </span>
+          </button>
+
+          <button type="button" class="studio-shot gs-reveal" data-open-project="cortex" aria-label="Inspect Cortex Enterprise AI">
+            <img src="./assets/portfolio/p14-cortex.webp" alt="Cortex Enterprise AI split-screen workflow analytics dashboard over alpine horizon" width="1586" height="992" loading="lazy" />
+            <span class="shot-badge" aria-hidden="true"><span class="shot-dot"></span><span>Inspect UI</span></span>
+            <span class="shot-caption">
+              <strong>Cortex Enterprise AI</strong>
+              <span>AI Infrastructure</span>
+            </span>
+          </button>
+
+          <button type="button" class="studio-shot gs-reveal" data-open-project="helios" aria-label="Inspect Helios Energy">
+            <img src="./assets/portfolio/p15-helios.webp" alt="Helios clean energy grid orchestration web platform with painterly cobalt twilight hero" width="1586" height="992" loading="lazy" />
+            <span class="shot-badge" aria-hidden="true"><span class="shot-dot"></span><span>Inspect UI</span></span>
+            <span class="shot-caption">
+              <strong>Helios Energy</strong>
+              <span>Climate &amp; CleanTech</span>
+            </span>
+          </button>
+
+          <button type="button" class="studio-shot gs-reveal" data-open-project="lumina" aria-label="Inspect Lumina Telemetry">
+            <img src="./assets/portfolio/p16-lumina.webp" alt="Lumina AI cloud telemetry console with translucent dark glass metrics over twilight horizon" width="1586" height="992" loading="lazy" />
+            <span class="shot-badge" aria-hidden="true"><span class="shot-dot"></span><span>Inspect UI</span></span>
+            <span class="shot-caption">
+              <strong>Lumina Telemetry</strong>
+              <span>Observability SaaS</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 4: "Don't take our word" Full-Bleed Draggable Testimonials Carousel -->
+    <section class="testimonials-band">
+      <div class="container">
+        <div class="band-head-row gs-reveal">
+          <div>
+            <h2 class="tsp-h2">Don&rsquo;t take our word</h2>
+            <p class="tsp-sub">Real outcomes from founders and operators who moved off bloated templates and manual ops.</p>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="round-arrow" id="car-prev" aria-label="Previous testimonial">&larr;</button>
+            <button type="button" class="round-arrow" id="car-next" aria-label="Next testimonial">&rarr;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-viewport" id="carousel-viewport">
+        <div class="carousel-track" id="carousel-track">
+          <article class="t-card t-card-dark">
+            <div class="t-card-tag">VERIFIED OUTCOME · CLIMATECOOL</div>
+            <p class="t-quote">&ldquo;TechXavier replaced our slow legacy site and manual dispatch with a 0.6s booking engine. Inbound conversion jumped 185% and booked over $340K in month one.&rdquo;</p>
+            <div class="t-author">
+              <span class="t-avatar t-avatar-dark">MV</span>
+              <div><strong>Marcus Vance</strong><span>COO, ClimateCool Solutions</span></div>
+            </div>
+          </article>
+
+          <article class="t-card">
+            <div class="t-card-tag">AI &amp; WORKFLOW AUTOMATION</div>
+            <p class="t-quote">&ldquo;Our underwriting intake used to stall for two full days on manual CRM entry. Their autonomous pipeline cut turnaround by 92% with zero missed leads.&rdquo;</p>
+            <div class="t-author">
+              <span class="t-avatar">NF</span>
+              <div><strong>Operations Lead</strong><span>Nexus Financial Group</span></div>
+            </div>
+          </article>
+
+          <article class="t-card">
+            <div class="t-card-tag">HEALTHCARE SAAS</div>
+            <p class="t-quote">&ldquo;Clean Figma systems, zero junior handoffs, and 100% code ownership from day one. Our billing and patient portal shipped on schedule with 99.9% uptime.&rdquo;</p>
+            <div class="t-author">
+              <span class="t-avatar">FC</span>
+              <div><strong>Product Director</strong><span>FluxaCare Health Suite</span></div>
+            </div>
+          </article>
+
+          <article class="t-card">
+            <div class="t-card-tag">HEADLESS COMMERCE</div>
+            <p class="t-quote">&ldquo;Moving off a bloated theme to TechXavier&rsquo;s 0.4s headless storefront immediately lifted online checkout volume by 310%. Night and day difference.&rdquo;</p>
+            <div class="t-author">
+              <span class="t-avatar">LL</span>
+              <div><strong>E-Commerce Head</strong><span>Luxe Living Interiors</span></div>
+            </div>
+          </article>
+
+          <article class="t-card">
+            <div class="t-card-tag">DIRECT SENIOR LEADERSHIP</div>
+            <p class="t-quote">&ldquo;You work directly with Saad Zaib, Mumair, Abdul Manan, Abdul Rehman, and Muhammad Adnan — never passed down to outsourced juniors or template builders.&rdquo;</p>
+            <div class="t-author">
+              <span class="t-avatar">TX</span>
+              <div><strong>TechXavier Senior Team</strong><span>Engineering &amp; Design HQ</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 5: 3-Step Fixed-Price Ladder (Exact #F5F6F5 Cards + CSS Step Counters) -->
+    <section class="pricing-band" id="pricing">
+      <div class="container">
+        <div class="pricing-head gs-reveal">
+          <h2 class="tsp-h2">Three steps.<br />Every one fixed-price.</h2>
+          <p class="tsp-sub">Most clients start with a Production &amp; UX Audit. Some stop there. Most fix what we find in a 2-week Sprint, then keep our senior team on.</p>
+        </div>
+
+        <div class="tsp-pricing-grid">
+          <article class="tsp-card gs-reveal">
+            <div class="tsp-step-meta"><span class="tsp-counter"></span><span>Week 1</span></div>
+            <h3 class="tsp-name">Production &amp; UX Audit</h3>
+            <p class="tsp-hook">What is leaking conversions, and what will it cost to fix?</p>
+            <div class="tsp-price-block">
+              <span class="tsp-amt tabular">$950</span>
+              <span class="tsp-term">5 days · 100% credited to Sprint</span>
+            </div>
+            <ul class="tsp-list">
+              <li>UX, Core Web Vitals, security &amp; SEO teardown</li>
+              <li>Ranked bottlenecks with exact fix costs</li>
+              <li>AI automation &amp; lead-dispatch opportunity map</li>
+              <li>45-min walkthrough call with Saad &amp; design lead</li>
+            </ul>
+            <button type="button" class="cta-pill cta-full" data-open-scheduler="Step 1: Production & UX Audit ($950)">
+              <span>Book an Audit</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="tsp-card gs-reveal">
+            <div class="tsp-step-meta"><span class="tsp-counter"></span><span>2 weeks</span></div>
+            <h3 class="tsp-name">AI or Launch Sprint</h3>
+            <p class="tsp-hook">Fix it, automate it, or ship it. On a fixed date.</p>
+            <div class="tsp-price-block">
+              <span class="tsp-prefix">from</span>
+              <span class="tsp-amt tabular">$1,499</span>
+              <span class="tsp-term">AI Starter · $4,000+ Web / App</span>
+            </div>
+            <ul class="tsp-list">
+              <li>AI Voice Receptionist (&lt;2s pickup, SMS &amp; CRM sync)</li>
+              <li>Or custom Next.js website / SaaS MVP build</li>
+              <li>Senior design + engineering team, zero templates</li>
+              <li>100% client-owned Git repo + 30-day monitoring</li>
+            </ul>
+            <button type="button" class="cta-pill cta-pill-white cta-full" data-open-scheduler="Step 2: AI or Launch Sprint (from $1,499)">
+              <span>Scope a Sprint</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="tsp-card gs-reveal">
+            <div class="tsp-step-meta"><span class="tsp-counter"></span><span>Quarterly</span></div>
+            <h3 class="tsp-name">Dedicated Team</h3>
+            <p class="tsp-hook">Keep a senior team without hiring one.</p>
+            <div class="tsp-price-block">
+              <span class="tsp-prefix">from</span>
+              <span class="tsp-amt tabular">$4,500</span>
+              <span class="tsp-term">/mo · App + web · Cancel quarterly</span>
+            </div>
+            <ul class="tsp-list">
+              <li>One senior team for product UI, app &amp; web</li>
+              <li>Weekly shipping, new features, CRO &amp; SEO</li>
+              <li>Direct Slack channel, NDA &amp; 99.9% uptime SLA</li>
+              <li>Scale capacity up or down each quarter</li>
+            </ul>
+            <button type="button" class="cta-pill cta-pill-white cta-full" data-open-scheduler="Step 3: Dedicated Team (from $4,500/mo)">
+              <span>Talk about a Retainer</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+        </div>
+
+        <p class="pricing-note">Every project includes 100% source code ownership, clean Figma systems, and zero vendor lock-in.</p>
+      </div>
+    </section>
+
+    <!-- BAND 6: Split FAQ + Lone Sticky Obsidian Quote Card with Live Canvas Shader Rim -->
+    <section class="faq-band" id="faq">
+      <div class="container faq-split">
+        <div class="faq-left">
+          <h2 class="tsp-h2 gs-reveal">Common questions</h2>
+
+          <div class="faq-accordion">
+            <details class="faq-row" open>
+              <summary><span>Where is TechXavier based, and do you work with US clients?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <p>Our engineering HQ is in Jauharabad, Pakistan, and we serve founders and companies across the United States, UK, and worldwide via US-overlap hours, Slack, and weekly live demos. You work directly with the senior architects and designers building your product.</p>
+            </details>
+
+            <details class="faq-row">
+              <summary><span>Do we own 100% of the code, designs, and AI workflows?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <p>Yes. Every Figma design system, Next.js/Node.js repository, cloud deployment, and Twilio/Python AI workflow lives inside your own company accounts under full mutual NDA.</p>
+            </details>
+
+            <details class="faq-row">
+              <summary><span>Why custom code instead of WordPress or Elementor themes?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <p>Page-builder templates add heavy plugin bloat, slow mobile load times past 4 seconds, and tank conversion rates. Our custom builds ship at ~0.4s Core Web Vitals with clean architecture that scales cleanly.</p>
+            </details>
+
+            <details class="faq-row">
+              <summary><span>How fast does the $1,499 AI Voice &amp; Intake Starter launch?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <p>In 7 to 14 days. We connect your number via Twilio, configure sub-2-second voice qualification and missed-call SMS follow-up, sync Google Calendar/CRM booking, and monitor it for 30 days.</p>
+            </details>
+
+            <details class="faq-row">
+              <summary><span>Who actually works on my project?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <p>Our senior leadership works hands-on: Saad Zaib (CEO &amp; Principal Architect), Mumair (Co-Founder &amp; Design Director), Abdul Manan (Senior UX/UI &amp; Interactive Dev), Abdul Rehman (Full-Stack &amp; Strategy), and Muhammad Adnan (AI &amp; Automation).</p>
+            </details>
+
+            <details class="faq-row">
+              <summary><span>Can you take over an AI-built prototype (Lovable, Bolt, Figma Make)?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <p>Yes. Start with our 5-day Production Audit ($950) to surface security, auth, payment, and database risks, then harden and ship it to real production in a 2-week Sprint.</p>
+            </details>
+
+            <details class="faq-row">
+              <summary><span>Looking for TechXavier IT Training Courses in Jauharabad?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <p>Our local in-person training institute runs at 45 A, Civil Line, Jauharabad. Call <a href="tel:+923025809021">+92 302 580 9021</a> or email <a href="mailto:contact@techxavier.com">contact@techxavier.com</a> for admissions.</p>
+            </details>
+          </div>
+        </div>
+
+        <!-- THE ONLY DARK SURFACE ON THE PAGE: Sticky Obsidian Card + Live Shader Canvas -->
+        <aside class="faq-sticky-wrap">
+          <div class="obsidian-card">
+            <canvas class="tss-glow" id="tss-glow" aria-hidden="true"></canvas>
+            <div class="obsidian-content">
+              <p class="obsidian-quote">&ldquo;We didn&rsquo;t want another cheap template site that leaks calls. TechXavier rebuilt our portal and dispatch from scratch — conversion jumped 185% in the first month.&rdquo;</p>
+              <div class="obsidian-author">
+                <strong>Marcus Vance</strong>
+                <span>COO, ClimateCool Solutions</span>
+              </div>
+              <button type="button" class="cta-pill cta-pill-light cta-full" data-open-scheduler="1-on-1 Strategy Call">
+                <span>Book a call</span>
+                <span class="arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="obsidian-email" data-copy-email="contact@techxavier.com">
+                <span>contact@techxavier.com</span>
+                <span class="copy-hint">Copy</span>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- BAND 7: Ultra-Minimal 4-Column White Footer (The Small Square Pattern) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="f-brand-col">
+          <a href="#top" class="brand" aria-label="TechXavier Home">
+            <img class="brand-logo-img brand-logo-footer" src="./assets/v2/logo.svg" alt="TechXavier" width="124" height="36" />
+          </a>
+          <p class="f-tagline">Product design, custom software, and AI automation for ambitious founders worldwide.</p>
+          <p class="f-address">45 A, Civil Line, Jauharabad, PK<br /><a href="mailto:contact@techxavier.com">contact@techxavier.com</a> · <a href="tel:+923025809021">+92 302 580 9021</a></p>
+        </div>
+
+        <div class="f-col">
+          <h4>SERVICES</h4>
+          <a href="#work">Product &amp; UI/UX Design</a>
+          <a href="#work">Custom SaaS &amp; Web Apps</a>
+          <a href="#studio">AI Voice &amp; Automation</a>
+          <a href="#pricing">Performance &amp; SEO</a>
+        </div>
+
+        <div class="f-col">
+          <h4>IMPORTANT LINKS</h4>
+          <a href="#work">Selected Work</a>
+          <a href="#pricing">Fixed Pricing</a>
+          <button type="button" class="f-btn" data-open-tool="ai-roi">AI ROI Calculator</button>
+          <button type="button" class="f-btn" data-open-tool="speed-roi">0.4s Speed Estimator</button>
+          <a href="#faq">FAQ &amp; Academy</a>
+        </div>
+
+        <div class="f-col">
+          <h4>ACCEPTED PAYMENTS</h4>
+          <div class="pay-list">
+            <span>Stripe</span>
+            <span>Wise</span>
+            <span>Payoneer</span>
+            <span>PayPal</span>
+            <span>US Bank</span>
+          </div>
+          <div class="f-socials">
+            <a href="https://www.linkedin.com/company/techxavier" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/techxavieroffical" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/techxavier" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 TechXavier. All rights reserved.</span>
+        <span>100% Client IP · Zero Templates</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: 1-on-1 Strategy Call Scheduler (@saadzaib) -->
+  <div class="modal" id="scheduler-modal" data-lenis-prevent aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="sched-title">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div>
+          <span class="modal-eyebrow">1-ON-1 STRATEGY CALL · @SAADZAIB</span>
+          <h3 id="sched-title">Book your free strategy call</h3>
+        </div>
+        <button type="button" class="modal-x" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <form id="scheduler-form" class="sched-form">
+        <div class="f-row-2">
+          <label class="f-field">
+            <span>Engagement</span>
+            <select id="scheduler-track" name="track">
+              <option>Free Strategy Call</option>
+              <option>Step 1: Production &amp; UX Audit ($950)</option>
+              <option>Step 2: AI or Launch Sprint (from $1,499)</option>
+              <option>Step 3: Dedicated Team (from $4,500/mo)</option>
+            </select>
+          </label>
+          <div class="f-field">
+            <span>Duration</span>
+            <div class="dur-row">
+              <button type="button" class="dur-pill" data-dur="15m">15m</button>
+              <button type="button" class="dur-pill is-on" data-dur="30m">30m</button>
+              <button type="button" class="dur-pill" data-dur="45m">45m</button>
+            </div>
+          </div>
+        </div>
+        <div class="f-row-2">
+          <label class="f-field"><span>Your name *</span><input type="text" name="name" required placeholder="Alex Rivera" /></label>
+          <label class="f-field"><span>Work email *</span><input type="email" name="email" required placeholder="alex@company.com" /></label>
+        </div>
+        <label class="f-field"><span>Project or bottleneck *</span><textarea name="brief" rows="3" required placeholder="Share your URL, product goal, or AI automation use case..."></textarea></label>
+        <div class="sched-meta">
+          <label class="nda-check"><input type="checkbox" checked /><span>100% Mutual NDA</span></label>
+          <span id="tz-sync">Timezone auto-synced</span>
+        </div>
+        <button type="submit" class="cta-pill cta-full"><span>Confirm Strategy Call</span><span class="arrow">&rarr;</span></button>
+        <div class="sched-confirm" id="sched-confirm" hidden></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Free Studio Tools (AI ROI & 0.4s Speed Lift) -->
+  <div class="modal" id="tools-modal" data-lenis-prevent aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="tools-title">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-top">
+        <div>
+          <span class="modal-eyebrow">TECHXAVIER FREE TOOLS</span>
+          <h3 id="tools-title">Estimate your production ROI</h3>
+        </div>
+        <button type="button" class="modal-x" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div class="tool-tabs">
+        <button type="button" class="t-tab is-on" data-tool-tab="ai-roi">AI Receptionist ROI</button>
+        <button type="button" class="t-tab" data-tool-tab="speed-roi">0.4s Speed Lift</button>
+      </div>
+
+      <div id="pane-ai-roi" class="calc-split">
+        <div class="calc-left">
+          <label class="r-field"><div class="r-head"><span>Missed calls / month</span><strong class="tabular" id="val-missed">45</strong></div><input type="range" id="in-missed" min="10" max="250" step="5" value="45" /></label>
+          <label class="r-field"><div class="r-head"><span>Average deal value</span><strong class="tabular" id="val-deal">$650</strong></div><input type="range" id="in-deal" min="150" max="5000" step="50" value="650" /></label>
+          <label class="r-field"><div class="r-head"><span>Close rate</span><strong class="tabular" id="val-close">30%</strong></div><input type="range" id="in-close" min="10" max="70" step="5" value="30" /></label>
+        </div>
+        <div class="calc-right">
+          <span class="calc-label">RECOVERED REVENUE</span>
+          <div class="calc-num tabular" id="out-ai-monthly">$8,775<span>/mo</span></div>
+          <div class="calc-subs">
+            <div><span>Annual upside</span><strong class="tabular" id="out-ai-annual">$105,300</strong></div>
+            <div><span>$1,499 payback</span><strong class="tabular" id="out-ai-payback" style="color:#F3B31B">5 days</strong></div>
+          </div>
+          <button type="button" class="cta-pill cta-pill-light cta-full" data-open-scheduler="Step 2: AI or Launch Sprint (from $1,499)">Deploy AI Starter &rarr;</button>
+        </div>
+      </div>
+
+      <div id="pane-speed-roi" class="calc-split" hidden>
+        <div class="calc-left">
+          <label class="r-field"><div class="r-head"><span>Monthly visitors</span><strong class="tabular" id="val-visits">12,000</strong></div><input type="range" id="in-visits" min="1000" max="100000" step="1000" value="12000" /></label>
+          <label class="r-field"><div class="r-head"><span>Current mobile LCP</span><strong class="tabular" id="val-lcp">4.2s</strong></div><input type="range" id="in-lcp" min="1.5" max="8.0" step="0.1" value="4.2" /></label>
+          <label class="r-field"><div class="r-head"><span>Current conversion rate</span><strong class="tabular" id="val-cvr">1.8%</strong></div><input type="range" id="in-cvr" min="0.5" max="6.0" step="0.1" value="1.8" /></label>
+        </div>
+        <div class="calc-right">
+          <span class="calc-label">MOVING TO 0.4s CUSTOM CODE</span>
+          <div class="calc-num tabular" id="out-speed-leads">+68<span> leads/mo</span></div>
+          <div class="calc-subs">
+            <div><span>Speed gain</span><strong class="tabular" id="out-speed-delta">3.8s faster</strong></div>
+            <div><span>Projected CVR</span><strong class="tabular" id="out-speed-cvr" style="color:#F3B31B">2.37%</strong></div>
+          </div>
+          <button type="button" class="cta-pill cta-pill-light cta-full" data-open-scheduler="Step 1: Production & UX Audit ($950)">Book $950 Audit &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: Full 32+ Projects Filterable Studio Archive -->
+  <div class="modal" id="archive-modal" data-lenis-prevent aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="archive-title">
+    <div class="modal-card modal-card-archive">
+      <div class="modal-top">
+        <div>
+          <span class="modal-eyebrow">COMPLETE STUDIO ARCHIVE · 2020–2026</span>
+          <h3 id="archive-title">All 32 Shipped Projects</h3>
+        </div>
+        <button type="button" class="modal-x" data-close-modal aria-label="Close archive">&times;</button>
+      </div>
+      <div class="archive-filters" id="archive-filters" role="tablist" aria-label="Filter projects by category">
+        <button type="button" class="arc-filter is-on" data-cat="All">All (32)</button>
+        <button type="button" class="arc-filter" data-cat="SaaS &amp; Web Apps">SaaS &amp; Web Apps</button>
+        <button type="button" class="arc-filter" data-cat="AI &amp; Automation">AI &amp; Automation</button>
+        <button type="button" class="arc-filter" data-cat="FinTech">FinTech</button>
+        <button type="button" class="arc-filter" data-cat="UI/UX Systems">UI/UX Systems</button>
+        <button type="button" class="arc-filter" data-cat="E-Commerce">E-Commerce</button>
+      </div>
+      <div class="archive-grid" id="archive-grid"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: Single Project Quick-Inspect Lightbox -->
+  <div class="modal" id="project-modal" data-lenis-prevent aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="proj-title">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-top">
+        <div>
+          <span class="modal-eyebrow" id="proj-cat">CASE STUDY</span>
+          <h3 id="proj-title">Project Title</h3>
+        </div>
+        <button type="button" class="modal-x" data-close-modal aria-label="Close project preview">&times;</button>
+      </div>
+      <div class="proj-preview-wrap" id="proj-preview-wrap"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Webflow-Grade Motion Stack: Lenis + GSAP + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
